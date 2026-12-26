@@ -219,3 +219,18 @@ footer{border-top:1px solid var(--line)}
 .focus .topic{font-size:clamp(10px,2.8vw,12px);letter-spacing:.09em}
 .focus .paperRef .read{font-size:22px}
 }
+
+#cv .aboutHead .portrait{width:178px;height:auto;margin:0 0 20px}
+#cv .aboutHead p{color:#44565b}
+#cv .career p a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+#cv .download{border-bottom:0}
+#cv .follow{margin-top:10px}
+#contact .follow{border-color:#ffffff45}
+#papers>.follow,#contact>.follow{max-width:none}
+.withYear{white-space:nowrap}
+@media (max-width:760px){
+ #cv .aboutHead{display:flex;gap:clamp(13px,4.7vw,24px);align-items:center;margin:0 0 24px}
+ #cv .aboutHead .portrait{width:clamp(76px,24vw,108px);margin:0}
+ #cv .aboutHead h2{font-size:clamp(22px,6.7vw,30px)}
+ #cv .aboutHead p{font-size:clamp(15px,4.2vw,17px);margin-top:3px}
+}
