@@ -257,3 +257,12 @@ footer{border-top:1px solid var(--line)}
  .continue-description{font-size:15px}
 }
 @media(prefers-reduced-motion:reduce){.continue-arrow{transition:none}}
+
+/* Extend the editorial navigation to the remaining pages. */
+#papers>.continue-section,#contact>.continue-section{max-width:none}
+#papers,#cv{padding-bottom:20px}
+#contact .continue-link{border-color:#ffffff45}
+#contact .continue-link:hover{background:#ffffff0d}
+@media(max-width:760px){
+ #papers,#cv{padding-bottom:14px}
+}
