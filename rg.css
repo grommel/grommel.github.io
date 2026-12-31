@@ -266,3 +266,59 @@ footer{border-top:1px solid var(--line)}
 @media(max-width:760px){
  #papers,#cv{padding-bottom:14px}
 }
+
+
+/* Teaching page: the established editorial layout. */
+#teaching{grid-template-columns:36% minmax(0,1fr);column-gap:5%;padding-bottom:20px}
+#teaching .teaching-opening{grid-column:1/-1;max-width:850px;margin:0 0 8px}
+#teaching .teaching-question{font:normal clamp(28px,3vw,43px)/1.14 var(--serif);letter-spacing:-.027em;color:var(--accent);text-wrap:balance}
+#teaching .teaching-opening p{max-width:740px}
+#teaching .teaching-row{grid-column:1/-1;display:grid;grid-template-columns:36% minmax(0,1fr);column-gap:5%;max-width:none;border-top:1px solid var(--line);margin-top:36px;padding-top:30px}
+#teaching .teaching-row .subTitle{max-width:90%}
+#teaching .teaching-body{max-width:685px;min-width:0}
+#teaching .teaching-body p:first-child{margin-top:0}
+#teaching .teaching-body h3{font:normal clamp(22px,2vw,26px)/1.22 var(--serif);color:var(--accent);letter-spacing:-.015em;margin:25px 0 0}
+#teaching .teaching-body h3:first-child{margin-top:0}
+#teaching .teaching-body h3+p{margin-top:8px}
+#teaching .experience-entry+.experience-entry{margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
+#teaching .experience-entry h3{margin:0;font-size:22px;color:var(--navy)}
+#teaching .experience-meta{display:block;color:var(--accent);font-size:14px;font-weight:600;margin:5px 0 0}
+#teaching .experience-entry p{margin-top:8px}
+#teaching .teaching-body .experience-entry:first-of-type{margin-top:24px}
+#teaching .resource-note{margin-top:12px}
+@media(max-width:760px){
+ #teaching{padding-bottom:14px}
+ #teaching .teaching-opening{margin-bottom:0}
+ #teaching .teaching-question{font-size:31px}
+ #teaching .teaching-row{display:block;margin-top:28px;padding-top:22px}
+ #teaching .teaching-row .subTitle{max-width:100%;margin-bottom:18px}
+ #teaching .teaching-body h3{font-size:23px}
+ #teaching .teaching-body .experience-entry h3{font-size:21px}
+}
+@media(min-width:841px) and (max-width:1050px){#links{gap:clamp(12px,1.8vw,20px)}}
+
+/* v002: editorial grouping, matching the Research page. */
+#teaching .teaching-opening{margin-bottom:4px}
+#teaching .teaching-approach{display:block;padding-top:28px}
+#teaching .teaching-approach>.subTitle{max-width:100%;margin-bottom:22px}
+#teaching .teaching-themes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 5%;max-width:none}
+#teaching .teaching-themes article{margin:0;padding:19px 0 0;border-top:1px solid var(--accent);min-width:0}
+#teaching .teaching-themes .subTitle{font:normal clamp(24px,2.1vw,31px)/1.16 var(--serif);letter-spacing:-.025em;color:var(--navy);margin:0;max-width:100%;text-wrap:balance}
+#teaching .teaching-themes p{font-size:17px;line-height:1.54;margin:12px 0 0}
+#teaching .experience-list{grid-column:1/-1;max-width:none;margin-top:26px;border-top:1px solid var(--line)}
+#teaching .experience-list .experience-entry{display:grid;grid-template-columns:36% minmax(0,1fr);gap:5%;margin:0;padding:20px 0;border-top:0;min-width:0}
+#teaching .experience-list .experience-entry+.experience-entry{border-top:1px solid var(--line)}
+#teaching .experience-list .experience-entry h3{margin:0;font-size:clamp(21px,1.95vw,25px);line-height:1.23;font-weight:normal;font-family:var(--serif);color:var(--navy);overflow-wrap:break-word}
+#teaching .experience-list .experience-meta{font-size:14px;line-height:1.45;margin-top:8px;color:var(--accent)}
+#teaching .experience-list .experience-entry p{margin:0;max-width:685px}
+@media(max-width:760px){
+ #teaching .teaching-approach{padding-top:22px}
+ #teaching .teaching-approach>.subTitle{margin-bottom:19px}
+ #teaching .teaching-themes{display:block}
+ #teaching .teaching-themes article{padding-top:16px;margin-top:25px}
+ #teaching .teaching-themes article:first-child{margin-top:0}
+ #teaching .teaching-themes .subTitle{font-size:25px}
+ #teaching .experience-list{margin-top:18px}
+ #teaching .experience-list .experience-entry{display:block;padding:18px 0}
+ #teaching .experience-list .experience-entry p{margin-top:12px}
+}
